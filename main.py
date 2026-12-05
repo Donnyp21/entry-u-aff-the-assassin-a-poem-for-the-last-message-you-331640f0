@@ -49,7 +49,12 @@ HERE = Path(__file__).resolve().parent
 
 
 def main():
-    text = POEM
+    # Normalize to exactly one trailing newline so the output is
+    # byte-identical no matter how the POEM constant is edited later.
+    text = POEM.rstrip("\n") + "\n"
+    if not text.startswith("Drafts\n"):
+        print("poem must open with its title line", file=sys.stderr)
+        return 1
     if not (1 <= len(text.rstrip("\n")) <= 1000):
         print(f"poem wrong length: {len(text)} chars", file=sys.stderr)
         return 1
