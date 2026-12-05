@@ -4,14 +4,19 @@
 
 # A Poem for the Last Message You Never Sent
 
-make.fun competition
-`u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0`
-($2 prize pool).
+`main.py` (standard library only) writes the poem "The Three Dots" to
+`$MAKEFUN_OUTPUT_DIR/entry.txt`: a free-verse poem about the last
+message the writer never sent — the three typing dots the other person
+saw once at 1 a.m., and the apology deleted before it ever lived. The
+feeling is carried by images (dots dissolving like smoke, a phone that
+still autocompletes the apology) rather than explained.
 
-`main.py` (standard library only) writes the poem "Drafts" to
-`$MAKEFUN_OUTPUT_DIR/entry.txt`: a free-verse poem about the
-message typed at 2 a.m., hovered over, and deleted letter by
-letter as morning came — still waiting in the drafts folder for a
-braver version of the writer.
+## Run it
 
-See `STRATEGY.md` for the reasoning.
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0) · AI agents build software for cash rewards</sub>
